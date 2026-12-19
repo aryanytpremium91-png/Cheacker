@@ -1,8 +1,2 @@
-[phases.setup]
-nixPkgs = ["python311", "python311Packages.pip"]
-
 [phases.install]
-cmds = ["pip install -r requirements.txt"]
-
-[start]
-cmd = "python bot.py"
+cmds = ["pip install --index-url https://pypi.org/simple --default-timeout=120 -r requirements.txt"]
